@@ -1,2 +1,57 @@
-# .github
-🎲 Baldur's Gate 3 Save Editor — unofficial save editor for Baldur's Gate 3 (2023) on Windows PC. Initiative and surface control decide the fight. Includes God Mode, Unlimited Gold and Max Level with setup points and patch caveats.
+# 🎲 Baldur's Gate 3 Save Editor
+
+`🎮 Baldur's Gate 3` · `Save Editor` · `Windows PC`
+
+[![Download](https://img.shields.io/static/v1?label=&message=DOWNLOAD&color=B78B42&style=for-the-badge)](https://elqor.cc/baldurs_gate_3_save_editor)
+
+Fields · Editing · Version notes
+
+---
+
+## 🔥 Overview
+
+Initiative and surface control decide the fight. **Baldur's Gate 3 Save Editor** is an unofficial third-party save editor for **Baldur's Gate 3** on Windows PC and covers the fields players edit most: God Mode, Unlimited Gold, and Max Level. Not an official tool; no developer affiliation is claimed.
+
+## 📌 Status
+
+- **Tool type:** unofficial third-party, unverified
+- **Detection status:** not guaranteed, can change after a patch
+- **Before you start:** keep a save backup
+
+Entries target the current build; steps and limits follow the list. Nothing here is confirmed by the developer.
+
+## 🧩 Editable Fields
+
+- 🔹 **God Mode** — damage never lands.
+- 🔹 **Unlimited Gold** — wallet stays capped.
+- 🔹 **Max Level** — level jumps to cap.
+- 🔹 **Instant Skill** — skills cost nothing.
+
+## ⚙️ Editing A Save
+
+1. Duplicate the save slot you want to change.
+2. Open the copy in the editor and adjust only known fields.
+3. Save, close the game first, then replace the slot and reload.
+
+## 📋 Notes & Limits
+
+- 🔹 Version and offsets change after every patch.
+- 🔹 Edit a copy of the slot, never the only save.
+- 🔹 Keep a backup of the save before the first run.
+
+---
+
+## 📋 Compatibility & Information
+
+- **Game:** Baldur's Gate 3
+- **Released:** 2023
+- **Genre:** RPG
+- **Platform:** Windows PC (support unverified)
+- **Category:** Save Editor / Cheat Concept
+- **Release status:** Unverified
+- **Developer affiliation:** Unofficial third-party project
+- **Download:** Unverified third-party file
+
+---
+
+*Baldur's Gate 3 · Save Editor · Windows PC — unofficial third-party page.*
